@@ -9,8 +9,8 @@
   <a href="#made-to-go-with-cocoonfe"><b>CocoonFE</b></a>
 </p>
 
-SnailUI gives the AYN Thor a new quick settings panel, notifications, volume bar and AYN button
-panel. Everything is soft, colourful and yours to rearrange.
+SnailUI gives the AYN Thor a new quick settings panel, notifications, volume bar, AYN button
+panel, screen savers and boot animations. Everything is soft, colourful and yours to rearrange.
 
 > [!NOTE]
 > SnailUI is NOT made by the Cocoon team or by AYN, so please don't send them bugs from here.
@@ -120,6 +120,29 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 * One bar for both screens instead of Android's popup
 * Switch between the upper screen, the lower screen or both with a key
 * Pick the shape, size, colour, position and how long it stays
+
+</details>
+
+<details>
+<summary><b>Screen savers</b></summary>
+<br>
+
+* Both screens show one space, so things travel from one to the other
+* Snail stroll, Bouncing snail, Bubbles, Big clock and Snail in space
+* A few old classics in SnailUI's style: Maze, Pipes, Dancing lines and Flower box
+* Or a slideshow of your own photos
+* Starts while the Thor is charging
+
+</details>
+
+<details>
+<summary><b>Boot animations</b></summary>
+<br>
+
+* Falling blocks, Rainbow snail, Ripple and Sunrise, in your own colour
+* Or your own video, GIF, picture or bootanimation.zip
+* Your old one can stay in the list, and going back is one tap
+* Plays on the upper screen. Needs root
 
 </details>
 
