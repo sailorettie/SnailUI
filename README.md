@@ -22,7 +22,7 @@ There are two versions. **SnailUI** needs root. **SnailUI Lite** doesn't, but it
 > itself is closed source for now.
 
 <p align="center">
-  <img src=".github/assets/quick-settings.jpg" width="100%" alt="The quick settings panel with stick lights, recording, brightness and a pet snail">
+  <img src=".github/assets/snailui.gif" width="85%" alt="Quick settings on the upper screen and the AYN button panel on the lower screen, changing through eight themes">
 </p>
 
 ## Which one do I need?
@@ -30,7 +30,8 @@ There are two versions. **SnailUI** needs root. **SnailUI Lite** doesn't, but it
 If your Thor is rooted, get **SnailUI**. If it isn't, get **SnailUI Lite**. Both are in the same release.
 
 <p align="center">
-  <img src=".github/assets/lite-panel.jpg" width="100%" alt="Two pages of the AYN button panel in SnailUI Lite, with music, brightness, volume, CPU, GPU, RAM and temperature">
+  <img src=".github/assets/lite-1.webp" width="49%" alt="A page in SnailUI Lite with music, brightness, volume, CPU, GPU, RAM and temperature">
+  <img src=".github/assets/lite-2.webp" width="49%" alt="A page in SnailUI Lite with CPU, a load graph, RAM, network speed, fan speed and a clock">
 </p>
 
 | | SnailUI Lite | SnailUI |
@@ -71,6 +72,10 @@ Tap one to open it.
 <summary><b>Quick settings</b></summary>
 <br>
 
+<p align="center">
+  <img src=".github/assets/quick-settings.webp" width="100%" alt="The quick settings panel with brightness, volume, tiles, performance and recording">
+</p>
+
 * Replaces Android's panel when you swipe down from the top
 * As many pages as you like, in a grid you choose
 * Drag tiles anywhere, make them bigger or smaller, give each its own colour
@@ -87,8 +92,10 @@ Tap one to open it.
 <br>
 
 <p align="center">
-  <img src=".github/assets/ayn-panel.jpg" width="49%" alt="A page with frame rate, processor, temperature, stick lights and instant replay">
-  <img src=".github/assets/ayn-panel-fun.jpg" width="49%" alt="A page with a calendar, dice, a coin, bubble wrap and a stopwatch">
+  <img src=".github/assets/ayn-stats.webp" width="49%" alt="A page with frame rate, CPU, GPU, RAM, power, temperature, fan, performance and instant replay">
+  <img src=".github/assets/ayn-controls.webp" width="49%" alt="A page with brightness, volume, fan mode, refresh rate and a few tiles">
+  <img src=".github/assets/ayn-games.webp" width="49%" alt="A page with stick lights, instant replay, screen recording and game buttons">
+  <img src=".github/assets/ayn-fun.webp" width="49%" alt="A page with a pet snail, a calendar, a stopwatch, a timer, dice, a coin and bubble wrap">
 </p>
 
 A panel for the lower screen that opens with the AYN button. You build the pages yourself.
@@ -109,6 +116,10 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 <summary><b>Task view</b></summary>
 <br>
 
+<p align="center">
+  <img src=".github/assets/task-view.webp" width="100%" alt="The task view with an open app as a big card">
+</p>
+
 * Replaces Android's recent apps
 * Your open apps as big cards or in a grid
 * Swipe a card up to close the app. A button moves it to the other screen
@@ -121,7 +132,8 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 <br>
 
 <p align="center">
-  <img src=".github/assets/stick-lights.jpg" width="100%" alt="The stick lights screen with a colour wheel and light shows">
+  <img src=".github/assets/stick-lights.webp" width="100%" alt="The stick lights screen with a pink left stick, a blue right stick and the light shows">
+  <img src=".github/assets/stick-lights-colour.webp" width="100%" alt="The colour wheel with swatches, strength and brightness">
 </p>
 
 * A full colour wheel, with the same or different lights on each stick
@@ -138,7 +150,9 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 <br>
 
 <p align="center">
-  <img src=".github/assets/gaming.jpg" width="100%" alt="The gaming screen with the stats overlay settings">
+  <img src=".github/assets/stats-overlay.webp" width="100%" alt="The stats overlay with FPS, CPU, GPU, temperature, watts, RAM and battery">
+  <img src=".github/assets/replay-effect.webp" width="49%" alt="The effect when a replay is saved, a strip of film">
+  <img src=".github/assets/screenshot-effect.webp" width="49%" alt="The effect when a screenshot is taken, a falling photo">
 </p>
 
 * **Stats overlay** on top of your game, with exactly the numbers you want, where you want them
@@ -153,6 +167,10 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 <summary><b>Notifications</b></summary>
 <br>
 
+<p align="center">
+  <img src=".github/assets/notifications.webp" width="100%" alt="The notifications panel with a message and a saved screenshot">
+</p>
+
 * A panel of their own when you swipe down in the top left corner
 * Ongoing notifications wait in a second tab so they're out of the way
 * Choose how many lines you see, how wide the panel is and where it hangs
@@ -164,6 +182,10 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 <summary><b>Volume bar</b></summary>
 <br>
 
+<p align="center">
+  <img src=".github/assets/volume-bar.webp" width="100%" alt="The volume bar for both screens at 62%">
+</p>
+
 * One bar for both screens instead of Android's popup
 * Switch between the upper screen, the lower screen or both with a key
 * Pick the shape, size, colour, position and how long it stays
@@ -173,6 +195,10 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 <details>
 <summary><b>Screen savers</b></summary>
 <br>
+
+<p align="center">
+  <img src=".github/assets/screen-savers.webp" width="100%" alt="Six screen savers on both screens: Snail stroll, Maze, Pipes, Snail in space, Dancing lines and Bubbles">
+</p>
 
 * Both screens show one space, so things travel from one to the other
 * Snail stroll, Bouncing snail, Bubbles, Big clock and Snail in space
@@ -186,6 +212,10 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 <summary><b>Boot animations</b></summary>
 <br>
 
+<p align="center">
+  <img src=".github/assets/boot-animations.webp" width="100%" alt="The four boot animations: Falling blocks, Rainbow snail, Ripple and Sunrise">
+</p>
+
 * Falling blocks, Rainbow snail, Ripple and Sunrise, in your own colour
 * Or your own video, GIF, picture or bootanimation.zip
 * Your old one can stay in the list, and going back is one tap
@@ -196,6 +226,10 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 <details>
 <summary><b>Style, presets and backups</b></summary>
 <br>
+
+<p align="center">
+  <img src=".github/assets/themes.webp" width="100%" alt="The 12 themes in the app">
+</p>
 
 * 12 themes, some of them glass
 * Light, dark or follow the system, with any accent colour
@@ -210,7 +244,7 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 <br>
 
 <p align="center">
-  <img src=".github/assets/update.jpg" width="100%" alt="The blue card in the app with a red Update available pill and a download button">
+  <img src=".github/assets/update.webp" width="100%" alt="The blue card in the app with a red Update available pill and a download button">
 </p>
 
 SnailUI looks for a new version here when you open it. Nothing is downloaded or installed until you
