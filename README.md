@@ -101,6 +101,7 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 * **Tools:** calendar, stopwatch, timer, counter, notes, titles, photos
 * **For fun:** pet snail, dice, coin flip, bubble wrap, reaction test, snail wisdom
 * Press, double press and hold can each do something different
+* Your own photo or GIF as the background
 
 </details>
 
@@ -200,7 +201,7 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 * Light, dark or follow the system, with any accent colour
 * Ready made presets to start from, all shown before you pick one
 * Change the corners, depth, blur, background and animations
-* Save your whole setup to a file and share it with others
+* Save your whole setup to a file and share it with others. Each one you save gets a tile, so you can switch back to its theme
 
 </details>
 
@@ -233,13 +234,13 @@ tap the button.
 
 **SnailUI**
 
-1. Get `SnailUI-v0.4.0.apk` from [**Releases**](../../releases) and install it.
+1. Get `SnailUI-v0.5.0.apk` from [**Releases**](../../releases) and install it.
 2. Open SnailUI. A small snail walks you through root, the permissions and the button service.
 3. Turn on the module in LSPosed with **System UI** as its scope, then restart the Thor once.
 
 **SnailUI Lite**
 
-1. Get `SnailUILite-v0.4.0.apk` from [**Releases**](../../releases) and install it.
+1. Get `SnailUILite-v0.5.0.apk` from [**Releases**](../../releases) and install it.
 2. Open SnailUI Lite and follow the snail. You don't have to restart.
 3. If Android says "Restricted setting", open App info, tap ⋮ and choose "Allow restricted settings". Then try again.
 
