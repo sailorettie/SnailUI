@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="../../releases"><b>Download</b></a> &nbsp;&nbsp;
+  <a href="#which-one-do-i-need"><b>Lite</b></a> &nbsp;&nbsp;
   <a href="#features"><b>Features</b></a> &nbsp;&nbsp;
   <a href="#install"><b>Install</b></a> &nbsp;&nbsp;
   <a href="#made-to-go-with-cocoonfe"><b>CocoonFE</b></a>
@@ -11,6 +12,8 @@
 
 SnailUI gives the AYN Thor a new quick settings panel, notifications, volume bar, AYN button
 panel, screen savers and boot animations. Everything is soft, colourful and yours to rearrange.
+
+There are two versions. **SnailUI** needs root. **SnailUI Lite** doesn't, but it can do less.
 
 > [!NOTE]
 > SnailUI is NOT made by the Cocoon team or by AYN, so please don't send them bugs from here.
@@ -21,6 +24,37 @@ panel, screen savers and boot animations. Everything is soft, colourful and your
 <p align="center">
   <img src=".github/assets/quick-settings.jpg" width="100%" alt="The quick settings panel with stick lights, recording, brightness and a pet snail">
 </p>
+
+## Which one do I need?
+
+If your Thor is rooted, get **SnailUI**. If it isn't, get **SnailUI Lite**. Both are in the same release.
+
+<p align="center">
+  <img src=".github/assets/lite-panel.jpg" width="100%" alt="Two pages of the AYN button panel in SnailUI Lite, with music, brightness, volume, CPU, GPU, RAM and temperature">
+</p>
+
+| | SnailUI Lite | SnailUI |
+|---|:-:|:-:|
+| Needs root | No | Yes |
+| AYN button panel with your own pages | Yes | Yes |
+| Quick settings and notifications | Open with the AYN button or a key | Swipe down |
+| Wi-Fi, Bluetooth, airplane, dark mode, night light | Opens Android's settings | Yes |
+| Upper screen brightness and volume | Yes | Yes |
+| Lower screen brightness and volume | No | Yes |
+| RAM | Yes | Yes |
+| CPU, GPU, temperature, fan speed | If your Thor allows it | Yes |
+| FPS and the stats overlay | No | Yes |
+| Performance, fan mode, refresh rate | No | Yes |
+| Screenshots of both screens | Yes | Yes |
+| Screen recording and instant replay | No | Yes |
+| Stick lights | No | Yes |
+| Task view | No | Yes |
+| Game profiles, pausing and closing games | No | Yes |
+| Screen savers | Yes | Yes |
+| Boot animations | No | Yes |
+| Themes, presets and sharing | Yes | Yes |
+
+What needs root is greyed out in SnailUI Lite. The list below is for SnailUI.
 
 ## Made to go with CocoonFE
 
@@ -62,11 +96,22 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 * **Stats:** frame rate, CPU, GPU, RAM, temperature, watts, fan speed, CPU cores, load graph
 * **Battery and network:** battery left, battery health, network speed, Wi-Fi signal, IP address, storage
 * **Controls:** performance, fan, refresh rate, brightness, volume, rumble, colour strength, night light, mute, music
-* **Shortcuts:** apps, websites, recent apps, home, sleep, power menu, screen recording
+* **Shortcuts:** apps, websites, recent apps, notifications, home, sleep, power menu, screen recording
 * **Games:** pause, close or swap the game, its profile, the stats overlay, instant replay
 * **Tools:** calendar, stopwatch, timer, counter, notes, titles, photos
 * **For fun:** pet snail, dice, coin flip, bubble wrap, reaction test, snail wisdom
 * Press, double press and hold can each do something different
+
+</details>
+
+<details>
+<summary><b>Task view</b></summary>
+<br>
+
+* Replaces Android's recent apps
+* Your open apps as big cards or in a grid
+* Swipe a card up to close the app. A button moves it to the other screen
+* It's off until you turn it on
 
 </details>
 
@@ -99,6 +144,7 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 * **Instant replay** keeps the last 15 to 60 seconds in memory and saves them when you ask. It's off until you turn it on
 * **Game profiles** switch performance, fan, refresh rate and brightness when a game opens, and back when you leave
 * **Screen recording** of the upper screen, the lower screen or both in one video, with sound
+* **Effects** for screenshots, replays and recordings. They don't show up in the picture or video
 
 </details>
 
@@ -150,6 +196,7 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 <summary><b>Style, presets and backups</b></summary>
 <br>
 
+* 12 themes, some of them glass
 * Light, dark or follow the system, with any accent colour
 * Ready made presets to start from, all shown before you pick one
 * Change the corners, depth, blur, background and animations
@@ -172,21 +219,39 @@ tap the button.
 
 ## What you need
 
+**SnailUI**
+
 * An AYN Thor with Android 13
 * Root with **Magisk**
 * **LSPosed**, for the swipe down and the volume bar
 
+**SnailUI Lite**
+
+* An AYN Thor with Android 13
+
 ## Install
 
-1. Get the APK from [**Releases**](../../releases) and install it.
+**SnailUI**
+
+1. Get `SnailUI-v0.4.0.apk` from [**Releases**](../../releases) and install it.
 2. Open SnailUI. A small snail walks you through root, the permissions and the button service.
 3. Turn on the module in LSPosed with **System UI** as its scope, then restart the Thor once.
+
+**SnailUI Lite**
+
+1. Get `SnailUILite-v0.4.0.apk` from [**Releases**](../../releases) and install it.
+2. Open SnailUI Lite and follow the snail. You don't have to restart.
+3. If Android says "Restricted setting", open App info, tap ⋮ and choose "Allow restricted settings". Then try again.
+
+Don't keep both installed, they use the same buttons.
 
 <details>
 <summary><b>How to remove it</b></summary>
 <br>
 
 Turn the module off in LSPosed, restart, then uninstall the app. Everything goes back to how it was.
+
+SnailUI Lite can be uninstalled like any other app.
 
 </details>
 
