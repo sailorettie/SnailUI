@@ -51,6 +51,7 @@ If your Thor is rooted, get **SnailUI**. If it isn't, get **SnailUI Lite**. Both
 | Stick lights | No | Yes |
 | Task view | No | Yes |
 | Game profiles, pausing and closing games | No | Yes |
+| Keyboard and trackpad | Yes | Yes |
 | Screen savers | Yes | Yes |
 | Boot animations | No | Yes |
 | Themes, presets and sharing | Yes | Yes |
@@ -109,6 +110,19 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 * **For fun:** pet snail, dice, coin flip, bubble wrap, reaction test, snail wisdom
 * Press, double press and hold can each do something different
 * Your own photo or GIF as the background
+
+</details>
+
+<details>
+<summary><b>Keyboard and trackpad</b></summary>
+<br>
+
+* A keyboard that fills a page of the AYN button panel and types on the upper screen
+* It can also be Android's keyboard
+* 20 languages and layouts, emoji, accents and key sounds
+* A trackpad page that moves a pointer on the upper screen, with tap to click and two finger scrolling
+* One settings page for both
+* No autocorrect or word suggestions
 
 </details>
 
@@ -248,7 +262,7 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 </p>
 
 SnailUI looks for a new version here when you open it. Nothing is downloaded or installed until you
-tap the button.
+tap the button, unless you turn on **Update automatically**. There's also a change log in the app.
 
 </details>
 
@@ -268,13 +282,13 @@ tap the button.
 
 **SnailUI**
 
-1. Get `SnailUI-v0.5.0.apk` from [**Releases**](../../releases) and install it.
+1. Get `SnailUI-v0.7.0.apk` from [**Releases**](../../releases) and install it.
 2. Open SnailUI. A small snail walks you through root, the permissions and the button service.
 3. Turn on the module in LSPosed with **System UI** as its scope, then restart the Thor once.
 
 **SnailUI Lite**
 
-1. Get `SnailUILite-v0.5.0.apk` from [**Releases**](../../releases) and install it.
+1. Get `SnailUILite-v0.7.0.apk` from [**Releases**](../../releases) and install it.
 2. Open SnailUI Lite and follow the snail. You don't have to restart.
 3. If Android says "Restricted setting", open App info, tap ⋮ and choose "Allow restricted settings". Then try again.
 
