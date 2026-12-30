@@ -52,6 +52,8 @@ If your Thor is rooted, get **SnailUI**. If it isn't, get **SnailUI Lite**. Both
 | Task view | No | Yes |
 | Game profiles, pausing and closing games | No | Yes |
 | Keyboard and trackpad | Yes | Yes |
+| Turning the lower screen black | Yes | Yes |
+| Keeping the controller on the upper screen | Only for the AYN button panel | Yes |
 | Screen savers | Yes | Yes |
 | Boot animations | No | Yes |
 | Themes, presets and sharing | Yes | Yes |
@@ -104,12 +106,13 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 * **Stats:** frame rate, CPU, GPU, RAM, temperature, watts, fan speed, CPU cores, load graph
 * **Battery and network:** battery left, battery health, network speed, Wi-Fi signal, IP address, storage
 * **Controls:** performance, fan, refresh rate, brightness, volume, rumble, colour strength, night light, mute, music
-* **Shortcuts:** apps, websites, recent apps, notifications, home, sleep, power menu, screen recording
+* **Shortcuts:** apps, websites, recent apps, notifications, home, sleep, lower screen off, power menu, screen recording
 * **Games:** pause, close or swap the game, its profile, the stats overlay, instant replay
 * **Tools:** calendar, stopwatch, timer, counter, notes, titles, photos
 * **For fun:** pet snail, dice, coin flip, bubble wrap, reaction test, snail wisdom
 * Press, double press and hold can each do something different
 * Your own photo or GIF as the background
+* **Lower screen off** makes the lower screen black until you touch it
 
 </details>
 
@@ -172,6 +175,7 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 * **Stats overlay** on top of your game, with exactly the numbers you want, where you want them
 * **Instant replay** keeps the last 15 to 60 seconds in memory and saves them when you ask. It's off until you turn it on
 * **Game profiles** switch performance, fan, refresh rate and brightness when a game opens, and back when you leave
+* **Keep the controller on the upper screen** while you touch the lower one
 * **Screen recording** of the upper screen, the lower screen or both in one video, with sound
 * **Effects** for screenshots, replays and recordings. They don't show up in the picture or video
 
@@ -282,13 +286,13 @@ tap the button, unless you turn on **Update automatically**. There's also a chan
 
 **SnailUI**
 
-1. Get `SnailUI-v0.7.0.apk` from [**Releases**](../../releases) and install it.
+1. Get `SnailUI-v0.8.0.apk` from [**Releases**](../../releases) and install it.
 2. Open SnailUI. A small snail walks you through root, the permissions and the button service.
 3. Turn on the module in LSPosed with **System UI** as its scope, then restart the Thor once.
 
 **SnailUI Lite**
 
-1. Get `SnailUILite-v0.7.0.apk` from [**Releases**](../../releases) and install it.
+1. Get `SnailUILite-v0.8.0.apk` from [**Releases**](../../releases) and install it.
 2. Open SnailUI Lite and follow the snail. You don't have to restart.
 3. If Android says "Restricted setting", open App info, tap ⋮ and choose "Allow restricted settings". Then try again.
 
