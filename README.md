@@ -18,7 +18,7 @@ There are two versions. **SnailUI** needs root. **SnailUI Lite** doesn't, but it
 > [!NOTE]
 > SnailUI is NOT made by the Cocoon team or by AYN, so please don't send them bugs from here.
 > 
-> SnailUI is an early preview and still being worked on. This page is only for downloads, the app
+> SnailUI is still being worked on. This page is only for downloads, the app
 > itself is closed source for now.
 
 <p align="center">
@@ -44,17 +44,20 @@ If your Thor is rooted, get **SnailUI**. If it isn't, get **SnailUI Lite**. Both
 | Lower screen brightness and volume | No | Yes |
 | RAM | Yes | Yes |
 | CPU, GPU, temperature, fan speed | If your Thor allows it | Yes |
-| FPS and the stats overlay | No | Yes |
+| FPS | No | Yes |
 | Performance, fan mode, refresh rate | No | Yes |
 | Screenshots of both screens | Yes | Yes |
 | Screen recording and instant replay | No | Yes |
 | Stick lights | No | Yes |
 | Task view | No | Yes |
-| Game profiles, pausing and closing games | No | Yes |
+| Pausing and closing games | No | Yes |
 | Keyboard and trackpad | Yes | Yes |
 | Turning the lower screen black | Yes | Yes |
 | Keeping the controller on the upper screen | Only for the AYN button panel | Yes |
 | Cards for new notifications, pop ups and the power menu | No | Yes |
+| Lock screen | Yes | Yes |
+| Status bar, back gesture and toasts | No | Yes |
+| Charging animation | Only for file transfer | Yes |
 | Screen savers | Yes | Yes |
 | Boot animations | No | Yes |
 | Themes, presets and sharing | Yes | Yes |
@@ -99,18 +102,19 @@ Tap one to open it.
   <img src=".github/assets/ayn-stats.webp" width="49%" alt="A page with frame rate, CPU, GPU, RAM, power, temperature, fan, performance and instant replay">
   <img src=".github/assets/ayn-controls.webp" width="49%" alt="A page with brightness, volume, fan mode, refresh rate and a few tiles">
   <img src=".github/assets/ayn-games.webp" width="49%" alt="A page with stick lights, instant replay, screen recording and game buttons">
-  <img src=".github/assets/ayn-fun.webp" width="49%" alt="A page with a pet snail, a calendar, a stopwatch, a timer, dice, a coin and bubble wrap">
+  <img src=".github/assets/ayn-fun.webp" width="49%" alt="A page with a pet snail, a calendar, a stopwatch, a timer, dice and a coin">
 </p>
 
 A panel for the lower screen that opens with the AYN button. You build the pages yourself.
 
 * **Stats:** frame rate, CPU, GPU, RAM, temperature, watts, fan speed, CPU cores, load graph
 * **Battery and network:** battery left, battery health, network speed, Wi-Fi signal, IP address, storage
-* **Controls:** performance, fan, refresh rate, brightness, volume, rumble, colour strength, night light, mute, music
+* **Controls:** performance, fan, refresh rate, brightness, volume, rumble, colour strength, night light, mute
+* **Music:** a player with three looks, Cover, Record and Cassette
 * **Shortcuts:** apps, websites, recent apps, notifications, home, sleep, lower screen off, power menu, screen recording
-* **Games:** pause, close or swap the game, its profile, the stats overlay, instant replay
-* **Tools:** calendar, stopwatch, timer, counter, notes, titles, photos
-* **For fun:** pet snail, dice, coin flip, bubble wrap, reaction test, snail wisdom
+* **Games:** pause, close or swap the game, instant replay
+* **Tools:** calendar, stopwatch, timer, counter, notes, checklist, sketch pad, flip clock, titles, photos
+* **For fun:** pet snail, dice, coin flip, reaction test, snail wisdom, lava lamp, tic tac toe, moon
 * Press, double press and hold can each do something different
 * Your own photo or GIF as the background
 * **Lower screen off** makes the lower screen black until you touch it
@@ -168,17 +172,16 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 <br>
 
 <p align="center">
-  <img src=".github/assets/stats-overlay.webp" width="100%" alt="The stats overlay with FPS, CPU, GPU, temperature, watts, RAM and battery">
   <img src=".github/assets/replay-effect.webp" width="49%" alt="The effect when a replay is saved, a strip of film">
   <img src=".github/assets/screenshot-effect.webp" width="49%" alt="The effect when a screenshot is taken, a falling photo">
 </p>
 
-* **Stats overlay** on top of your game, with exactly the numbers you want, where you want them
 * **Instant replay** keeps the last 15 to 60 seconds in memory and saves them when you ask. It's off until you turn it on
-* **Game profiles** switch performance, fan, refresh rate and brightness when a game opens, and back when you leave
-* **Keep the controller on the upper screen** while you touch the lower one
+* **Keep the controller on the upper screen** while you use the AYN button panel, or always
+* **Controller style**: AYN's layout or Xbox, which swaps A/B and X/Y
 * **Screen recording** of the upper screen, the lower screen or both in one video, with sound
 * **Effects** for screenshots, replays and recordings. They don't show up in the picture or video
+* The stats overlay and game profiles are in [Solar Manager](https://github.com/sailorettie/Solar) now
 
 </details>
 
@@ -195,6 +198,7 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 * Choose how many lines you see, how wide the panel is and where it hangs
 * Set how wide that corner is. The rest of the edge opens quick settings
 * New notifications show up as a card, and as a small one in the corner while you play
+* Toasts, the short messages from apps, in eight styles
 
 </details>
 
@@ -206,6 +210,29 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 * It works in every app you tick for SnailUI in LSPosed. Apps that draw their own pop ups keep them
 * Hold the power button for power off, restart and a button that opens SnailUI
 * Each one can be turned off to get Android's back
+
+</details>
+
+<details>
+<summary><b>Lock screen</b></summary>
+<br>
+
+* For both screens, with eight clocks
+* Moving backgrounds, or one or two of your own pictures
+* Notifications, music, battery and your next alarm on the lower screen
+* Unlock it with a swipe, a tap or a button
+* It's off until you turn it on. It doesn't keep anyone out, for that you need a PIN in Android's settings
+
+</details>
+
+<details>
+<summary><b>Status bar and back gesture</b></summary>
+<br>
+
+* Four icon styles, five batteries and a clock on the left, in the middle or on the right
+* You can hide icons you don't need
+* The status bar is off until you turn it on
+* Eight styles for the arrow that shows up when you swipe back
 
 </details>
 
@@ -255,6 +282,16 @@ A panel for the lower screen that opens with the AYN button. You build the pages
 </details>
 
 <details>
+<summary><b>Charging animation</b></summary>
+<br>
+
+* Starts at the charging port and goes through both screens
+* Six animations, in your own colour or by battery level
+* One more for when you pick file transfer
+
+</details>
+
+<details>
 <summary><b>Style, presets and backups</b></summary>
 <br>
 
@@ -283,6 +320,11 @@ tap the button, unless you turn on **Update automatically**. There's also a chan
 
 </details>
 
+## More apps
+
+[**Solar Manager**](https://github.com/sailorettie/Solar) is my performance app for the Thor, with power modes, a fan
+curve, settings for each game and a stats overlay. If you install it, SnailUI gets a few modules for it. It's a very early alpha.
+
 ## What you need
 
 **SnailUI**
@@ -299,14 +341,14 @@ tap the button, unless you turn on **Update automatically**. There's also a chan
 
 **SnailUI**
 
-1. Get `SnailUI-v0.9.0.apk` from [**Releases**](../../releases) and install it.
+1. Get `SnailUI-v1.0.0.apk` from [**Releases**](../../releases) and install it.
 2. Open SnailUI. A small snail walks you through root, the permissions and the button service.
 3. Turn on the module in LSPosed with **System UI** as its scope. For the pop ups, also tick **Settings**, **Odin settings**, **Permission controller** and **Package installer**.
 4. Restart the Thor once.
 
 **SnailUI Lite**
 
-1. Get `SnailUILite-v0.9.0.apk` from [**Releases**](../../releases) and install it.
+1. Get `SnailUILite-v1.0.0.apk` from [**Releases**](../../releases) and install it.
 2. Open SnailUI Lite and follow the snail. You don't have to restart.
 3. If Android says "Restricted setting", open App info, tap ⋮ and choose "Allow restricted settings". Then try again.
 
